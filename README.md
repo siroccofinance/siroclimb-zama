@@ -6,7 +6,9 @@ you want. Every run is solo, and it holds **real tokens**: your stake plus three
 borrowed from the **Sirocco Reserve**, a confidential cUSDC lending pool, buys the market's
 confidential token at the **Sirocco desk** (a long), or the token is borrowed from the desk and sold
 (a short). At the end the position is closed with the desk and the loan is repaid with interest.
-The game keeps its amplification on top: every price move counts several times over on the stairs (the game boost, per market, bigger for quieter markets: **×90** Tesla, Apple, Amazon, **×25** NVIDIA, **×60** gold, **×200** the pound), and the
+The game keeps its amplification on top: every price move counts several times over on the stairs
+(the game boost, per market, bigger for quieter markets: **×90** Tesla, Apple, Amazon, **×25** NVIDIA,
+**×60** gold, **×200** the pound), and the
 part of the payout beyond the real position, the **game boost**, is settled with the reserve.
 Lenders earn the borrow interest and carry the players' gains and losses.
 
